@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moloko.equipcngroup.com/sitemap.xml
